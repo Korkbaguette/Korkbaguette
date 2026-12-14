@@ -10,3 +10,9 @@ $\color{#EE6666}{\text{I believe in good things, only come to those who wait...}
 
 **$\color{#375299}{\text{Wandering about a clockwork staircase, ascending and descending... You will get lost.}}$**
 # **$\color{#375299}{\text{˚₊‧꒰ა ✦ ໒꒱ ‧₊˚}}$**
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31a43kzgyotgcmtdkfra73amecqy&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=63d7d9&bar_color_cover=false">
+  </a>
+</p>
