@@ -3,7 +3,7 @@
 # $\color{#E3ACAE}{\text{De ce paradoxe, je ne suis complice. Souffrez qu'une autre, en moi se glisse}}$
 
 # $\color{#E3ACAE}{\text{Car sans logique, je me quitte. Aussi bien satanique, qu' Angélique.}}$
-$ \color{#FFB6CF}{\text{꒰ঌ  ˚   *Shu Itsuki.*   🪽𓏻𓏻}}$
+$\color{#FFB6CF}{\text{꒰ঌ  ˚   *Shu Itsuki.*   🪽𓏻𓏻}}$
 
 
 ![image alt](https://github.com/Korkbaguette/-/blob/f6a47cee0b47dde12987cec4a69c9eee4896a877/%E0%BC%98%20%E2%8B%86%20shu%20hdr.jfif)
