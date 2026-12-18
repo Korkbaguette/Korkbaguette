@@ -1,9 +1,9 @@
 <img src="https://github.com/Korkbaguette/-/blob/d1e7e77581fb474d4a119ec7f48f6575078b1f56/download%20-%202026-12-18T174532.848.jfif" alt="description" width="740" height=400 />
 
 
-$\color{#E3ACAE}{\text{**De ce paradoxe, je ne suis complice. Souffrez qu'une autre, en moi se glisse.**}
+**$\color{#E3ACAE}{\text{**De ce paradoxe, je ne suis complice. Souffrez qu'une autre, en moi se glisse.**}}$**
 
-$\color{#E3ACAE}{\text{**Car sans logique, je me quitte. Aussi bien satanique, qu' Angélique.**}}$
+**$\color{#E3ACAE}{\text{Car sans logique, je me quitte. Aussi bien satanique, qu' Angélique.}}$**
 
 # $\color{#E2A6BA}{\text{╭₊˚๑ ౨ৎ ☁️₊˚੭ }}$
 
