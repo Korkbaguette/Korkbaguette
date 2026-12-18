@@ -1,4 +1,4 @@
-
+<img src="path/to/image.png" alt="Description" width="1000" />
 
 $\color{#E3ACAE}{\text{De ce paradoxe, je ne suis complice. Souffrez qu'une autre, en moi se glisse}}$
 
