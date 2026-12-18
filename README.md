@@ -5,7 +5,7 @@ $\color{#E3ACAE}{\text{**De ce paradoxe, je ne suis complice. Souffrez qu'une au
 
 $\color{#E3ACAE}{\text{**Car sans logique, je me quitte. Aussi bien satanique, qu' Angélique.**}}$
 
-# ╭₊˚๑ ౨ৎ ☁️₊˚੭ 
+# $\color{#E2A6BA}{\text{╭₊˚๑ ౨ৎ ☁️₊˚੭ }}$
 
 $\color{#FFB6CF}{\text{꒰ঌ  ˚*Shu Itsuki.*𓏻𓏻  ── .✦}}$
 
