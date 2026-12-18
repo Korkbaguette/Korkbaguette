@@ -17,4 +17,4 @@ $\color{#FFB6CF}{\text{꒰ঌ  ˚*Shu Itsuki.*𓏻𓏻  ── .✦}}$
   </a>
 </p>
 
-<image src="https://github.com/Korkbaguette/-/blob/3ee811cdad5685adf22b038fb6620f8cdfa900d8/download%20-%202026-12-18T180307.257.jfif" alt="description" width="610" height=320 />
+<image src="https://github.com/Korkbaguette/-/blob/3ee811cdad5685adf22b038fb6620f8cdfa900d8/download%20-%202026-12-18T180307.257.jfif" alt="description" width="600" height=310 />
