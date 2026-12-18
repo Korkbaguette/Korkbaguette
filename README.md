@@ -1,14 +1,8 @@
 
 
-$\color{#E3ACAE}{\text{De ce paradoxe
-Je ne suis complice
-Souffrez qu'une autre
-En moi se glisse}}$
+$\color{#E3ACAE}{\text{De ce paradoxe, je ne suis complice. Souffrez qu'une autre, en moi se glisse}}$
 
-$\color{#E3ACAE}{\text{Car sans logique
-Je me quitte
-Aussi bien satanique
-Qu'Angélique}}$
+$\color{#E3ACAE}{\text{Car sans logique, je me quitte. Aussi bien satanique, qu'Angélique}}$
 
 
 ![image alt](https://github.com/Korkbaguette/-/blob/f6a47cee0b47dde12987cec4a69c9eee4896a877/%E0%BC%98%20%E2%8B%86%20shu%20hdr.jfif)
