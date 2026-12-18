@@ -16,3 +16,5 @@ $\color{#FFB6CF}{\text{꒰ঌ  ˚*Shu Itsuki.*𓏻𓏻  ── .✦}}$
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31a43kzgyotgcmtdkfra73amecqy&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=63d7d9&bar_color_cover=false">
   </a>
 </p>
+
+
