@@ -5,8 +5,7 @@ $\color{#E3ACAE}{\text{De ce paradoxe, je ne suis complice. Souffrez qu'une autr
 $\color{#E3ACAE}{\text{Car sans logique, je me quitte. Aussi bien satanique, qu'Angélique}}$
 
 
-![image alt](https://github.com/Korkbaguette/-/blob/f6a47cee0b47dde12987cec4a69c9eee4896a877/%E0%BC%98%20%E2%8B%86%20shu%20hdr.jfif)
-<img src="https://github.com/Korkbaguette/-/blob/f6a47cee0b47dde12987cec4a69c9eee4896a877/%E0%BC%98%20%E2%8B%86%20shu%20hdr.jfif" alt="Description" width="300">
+![image alt](https://github.com/Korkbaguette/-/blob/f6a47cee0b47dde12987cec4a69c9eee4896a877/%E0%BC%98%20%E2%8B%86%20shu%20hdr.jfif) width= 1000
 
 
 <p align="center">
